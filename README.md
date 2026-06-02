@@ -1,5 +1,3 @@
-# This repository contains a structured phishing investigation playbook developed using Microsoft Defender XDR Advanced Hunting.
-
 ## Overview:
 
 This repository contains a structured phishing investigation playbook developed using Microsoft Defender XDR Advanced Hunting.
